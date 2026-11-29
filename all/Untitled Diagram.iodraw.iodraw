@@ -1,6 +1,6 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" version="24.7.17">
   <diagram name="Page-1" id="fFPHbiGd-OY43dxcQKLc">
-    <mxGraphModel dx="919" dy="279" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1308" dy="488" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -323,7 +323,7 @@
           <mxGeometry width="90" height="47" as="geometry" />
         </mxCell>
         <mxCell id="-n-hT3g-6XXC-yF9pKEc-23" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Normalized&lt;br&gt;Priors&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="-n-hT3g-6XXC-yF9pKEc-29" vertex="1">
-          <mxGeometry y="8.5" width="91" height="35.5" as="geometry" />
+          <mxGeometry y="5.75" width="91" height="35.5" as="geometry" />
         </mxCell>
         <mxCell id="-n-hT3g-6XXC-yF9pKEc-32" value="" style="group" parent="1" vertex="1" connectable="0">
           <mxGeometry x="969.5" y="280.5" width="78.22999999999999" height="46" as="geometry" />
