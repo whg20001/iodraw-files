@@ -422,7 +422,7 @@
           <mxGeometry x="547.04" y="191.51" width="59.33" height="38" as="geometry" />
         </mxCell>
         <mxCell id="6gwJTtcn8WrW1nPztkGr-5" value="" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/svg+xml,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMTciIGhlaWdodD0iNzEiIHZpZXdCb3g9IjAgMCAxMTcgNzEiCiAgICAgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIj4KICA8dGl0bGUgaWQ9InRpdGxlIj7OsiBzdWJzY3JpcHQgRyBhbmQgViBzdWJzY3JpcHQgRzwvdGl0bGU+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImxhdmVuZGVyIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBzdG9wLWNvbG9yPSIjZTRkNGY0Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2U2ZDZmYSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3QgeD0iMy44IiB5PSI0LjciIHdpZHRoPSIxMDguMyIgaGVpZ2h0PSI2Mi41IiByeD0iMTIuOCIKICAgICAgICBmaWxsPSJ1cmwoI2xhdmVuZGVyKSIgc3Ryb2tlPSIjYmNhYWM4IiBzdHJva2Utd2lkdGg9IjIiLz4KICA8ZyBmaWxsPSIjMTkxNjFkIiBmb250LWZhbWlseT0iVGltZXMgTmV3IFJvbWFuLCBMaWJlcmF0aW9uIFNlcmlmLCBzZXJpZiIKICAgICBmb250LXN0eWxlPSJpdGFsaWMiIGZvbnQtd2VpZ2h0PSI3MDAiPgogICAgPHRleHQgeD0iMjYuNyIgeT0iNDQuMSIgZm9udC1zaXplPSIzMi4yIj7OsjwvdGV4dD4KICAgIDx0ZXh0IHg9IjQxLjYiIHk9IjUwLjUiIGZvbnQtc2l6ZT0iMjIiPkc8L3RleHQ+CiAgICA8dGV4dCB4PSI1OC41IiB5PSI0NC45IiBmb250LXNpemU9IjMwLjQiPlY8L3RleHQ+CiAgICA8dGV4dCB4PSI3Ny40IiB5PSI1MC41IiBmb250LXNpemU9IjIyIj5HPC90ZXh0PgogIDwvZz4KPC9zdmc+Cg==;" vertex="1" parent="1">
-          <mxGeometry x="547.04" y="309.75" width="63.03" height="38.25" as="geometry" />
+          <mxGeometry x="547.04" y="309.63" width="63.03" height="38.25" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
