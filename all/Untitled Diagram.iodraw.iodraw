@@ -83,16 +83,16 @@
           <mxGeometry x="982.81" y="379.75" width="87" height="131" as="geometry" />
         </mxCell>
         <mxCell id="B-t6EtdLoiuHXEBSOWOZ-6" value="" style="group" parent="1" vertex="1" connectable="0">
-          <mxGeometry x="418" y="15" width="73" height="69.26" as="geometry" />
+          <mxGeometry x="418" y="15" width="68.11999999999999" height="70.78999999999999" as="geometry" />
         </mxCell>
         <mxCell id="drXh23H-NoJyjBQbCX_v-16" value="" style="shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rotation=90;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="B-t6EtdLoiuHXEBSOWOZ-6" vertex="1">
-          <mxGeometry x="1.46" y="0.9275892857142858" width="70.08000000000001" height="67.40482142857142" as="geometry" />
+          <mxGeometry x="3.8" y="-1.54" width="64.32" height="72.33" as="geometry" />
         </mxCell>
         <mxCell id="drXh23H-NoJyjBQbCX_v-18" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 15px;&quot;&gt;&lt;b style=&quot;&quot;&gt;Logistic&amp;nbsp;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;font-size: 15px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 15px;&quot;&gt;&lt;b style=&quot;&quot;&gt;Regression&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="B-t6EtdLoiuHXEBSOWOZ-6" vertex="1">
-          <mxGeometry y="15.661829761904759" width="73" height="35.45452380952381" as="geometry" />
+          <mxGeometry y="15.661829761904759" width="67" height="35.45452380952381" as="geometry" />
         </mxCell>
         <mxCell id="B-t6EtdLoiuHXEBSOWOZ-7" value="" style="group" parent="1" vertex="1" connectable="0">
-          <mxGeometry x="428" y="132.01" width="73.01" height="68.06" as="geometry" />
+          <mxGeometry x="415" y="125.99999999999999" width="73.01" height="68.06" as="geometry" />
         </mxCell>
         <mxCell id="B-t6EtdLoiuHXEBSOWOZ-8" value="" style="shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rotation=90;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="B-t6EtdLoiuHXEBSOWOZ-7" vertex="1">
           <mxGeometry x="4.37" y="-2.06" width="68.64" height="70.12" as="geometry" />
