@@ -98,7 +98,7 @@
           <mxGeometry x="1.4300000000000002" y="0.8839285714285714" width="68.64" height="64.23214285714286" as="geometry" />
         </mxCell>
         <mxCell id="B-t6EtdLoiuHXEBSOWOZ-9" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 15px;&quot;&gt;&lt;b style=&quot;&quot;&gt;Logistic&amp;nbsp;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;font-size: 15px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 15px;&quot;&gt;&lt;b style=&quot;&quot;&gt;Regression&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="B-t6EtdLoiuHXEBSOWOZ-7" vertex="1">
-          <mxGeometry y="14.924642857142855" width="71.5" height="33.785714285714285" as="geometry" />
+          <mxGeometry y="14.92" width="57" height="28.08" as="geometry" />
         </mxCell>
         <mxCell id="B-t6EtdLoiuHXEBSOWOZ-11" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fillColor=#66B2FF;strokeColor=none;" parent="1" edge="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
