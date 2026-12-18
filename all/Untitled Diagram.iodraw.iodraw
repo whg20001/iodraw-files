@@ -346,8 +346,8 @@
         <mxCell id="-n-hT3g-6XXC-yF9pKEc-27" value="" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;" parent="1" vertex="1">
           <mxGeometry x="703.61" y="124.89" width="90" height="47" as="geometry" />
         </mxCell>
-        <mxCell id="-n-hT3g-6XXC-yF9pKEc-28" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Feature mapping&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;amd&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;&amp;nbsp;Std&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="715.11" y="133.39000000000001" width="67" height="30" as="geometry" />
+        <mxCell id="-n-hT3g-6XXC-yF9pKEc-28" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Feature map&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;and Std&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="715.11" y="133.39" width="76.89" height="30" as="geometry" />
         </mxCell>
         <mxCell id="-n-hT3g-6XXC-yF9pKEc-22" value="" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;" parent="1" vertex="1">
           <mxGeometry x="703.61" y="26.159999999999997" width="90" height="47" as="geometry" />
