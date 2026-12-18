@@ -346,8 +346,8 @@
         <mxCell id="-n-hT3g-6XXC-yF9pKEc-27" value="" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;" parent="1" vertex="1">
           <mxGeometry x="703.61" y="124.89" width="90" height="47" as="geometry" />
         </mxCell>
-        <mxCell id="-n-hT3g-6XXC-yF9pKEc-28" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Feature map&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;and Std&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
-          <mxGeometry x="715.11" y="133.39" width="76.89" height="30" as="geometry" />
+        <mxCell id="-n-hT3g-6XXC-yF9pKEc-28" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Feature map&amp;nbsp;&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;and&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 14px; font-family: &amp;quot;Times New Roman&amp;quot;; background-color: transparent;&quot;&gt;Standardization&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 14px; font-family: &amp;quot;Times New Roman&amp;quot;; background-color: transparent;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="709.0500000000001" y="132.23999999999998" width="76.89" height="30" as="geometry" />
         </mxCell>
         <mxCell id="-n-hT3g-6XXC-yF9pKEc-22" value="" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;" parent="1" vertex="1">
           <mxGeometry x="703.61" y="26.159999999999997" width="90" height="47" as="geometry" />
@@ -363,6 +363,9 @@
         </mxCell>
         <mxCell id="-n-hT3g-6XXC-yF9pKEc-61" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
           <mxGeometry x="842.61" y="124.85999999999997" width="75.62" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c9g0UlCsCojFsaJ365QF-31" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="-n-hT3g-6XXC-yF9pKEc-63" target="6gwJTtcn8WrW1nPztkGr-15">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="-n-hT3g-6XXC-yF9pKEc-63" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;MAP&amp;nbsp;&lt;/span&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
           <mxGeometry x="843.61" y="132.85999999999999" width="32.19" height="30" as="geometry" />
