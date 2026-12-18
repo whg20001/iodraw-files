@@ -386,7 +386,7 @@
           <mxGeometry x="900.3799999999999" y="260.74" width="17" height="15.76" as="geometry" />
         </mxCell>
         <mxCell id="c9g0UlCsCojFsaJ365QF-28" value="&lt;font size=&quot;1&quot; style=&quot;&quot; face=&quot;Times New Roman&quot;&gt;&lt;b style=&quot;font-size: 14px;&quot;&gt;Source-domain training&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="270.04" y="506.75" width="258" height="23.25" as="geometry" />
+          <mxGeometry x="466" y="304" width="258" height="23.25" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
