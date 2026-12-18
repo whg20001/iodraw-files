@@ -16,9 +16,6 @@
         <mxCell id="7bDnr3Ppcv0n4RUeJiXn-13" value="" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;arcSize=5;" parent="1" vertex="1">
           <mxGeometry x="1407" y="141.5" width="126.07" height="147" as="geometry" />
         </mxCell>
-        <mxCell id="7bDnr3Ppcv0n4RUeJiXn-5" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=2;dashed=1;" parent="1" vertex="1">
-          <mxGeometry x="228" y="2.75" width="411" height="518.5" as="geometry" />
-        </mxCell>
         <mxCell id="drXh23H-NoJyjBQbCX_v-42" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;dashed=1;" parent="1" vertex="1">
           <mxGeometry x="240.5" y="269" width="383.5" height="108.5" as="geometry" />
         </mxCell>
@@ -52,10 +49,10 @@
         <mxCell id="drXh23H-NoJyjBQbCX_v-14" value="&lt;font size=&quot;1&quot; face=&quot;Times New Roman&quot;&gt;&lt;b style=&quot;font-size: 14px;&quot;&gt;Global branch&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
           <mxGeometry x="245.94" y="269" width="127" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="7bDnr3Ppcv0n4RUeJiXn-7" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#66B2FF;strokeColor=none;" parent="1" source="drXh23H-NoJyjBQbCX_v-2" target="7bDnr3Ppcv0n4RUeJiXn-5" edge="1">
+        <mxCell id="7bDnr3Ppcv0n4RUeJiXn-7" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#66B2FF;strokeColor=none;" parent="1" source="drXh23H-NoJyjBQbCX_v-2" edge="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="120" y="596" as="sourcePoint" />
-            <mxPoint x="170" y="546" as="targetPoint" />
+            <mxPoint x="228" y="262" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7bDnr3Ppcv0n4RUeJiXn-8" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fillColor=#66B2FF;strokeColor=none;" parent="1" edge="1">
