@@ -427,8 +427,8 @@
             <mxPoint x="1209" y="292.92" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="c9g0UlCsCojFsaJ365QF-12" value="" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;" vertex="1" parent="1">
-          <mxGeometry x="556" y="299" width="120" height="80" as="geometry" />
+        <mxCell id="c9g0UlCsCojFsaJ365QF-12" value="" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;size=0.10805796109713128;" vertex="1" parent="1">
+          <mxGeometry x="180" y="621" width="120" height="80" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
