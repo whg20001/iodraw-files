@@ -83,13 +83,13 @@
           <mxGeometry x="982.81" y="379.75" width="87" height="131" as="geometry" />
         </mxCell>
         <mxCell id="B-t6EtdLoiuHXEBSOWOZ-6" value="" style="group" parent="1" vertex="1" connectable="0">
-          <mxGeometry x="418" y="14.999999999999998" width="73.5" height="69.26" as="geometry" />
+          <mxGeometry x="418" y="15" width="73" height="69.26" as="geometry" />
         </mxCell>
         <mxCell id="drXh23H-NoJyjBQbCX_v-16" value="" style="shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rotation=90;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="B-t6EtdLoiuHXEBSOWOZ-6" vertex="1">
-          <mxGeometry x="1.47" y="0.9275892857142858" width="70.56" height="67.40482142857142" as="geometry" />
+          <mxGeometry x="1.46" y="0.9275892857142858" width="70.08000000000001" height="67.40482142857142" as="geometry" />
         </mxCell>
         <mxCell id="drXh23H-NoJyjBQbCX_v-18" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 15px;&quot;&gt;&lt;b style=&quot;&quot;&gt;Logistic&amp;nbsp;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;font-size: 15px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 15px;&quot;&gt;&lt;b style=&quot;&quot;&gt;Regression&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="B-t6EtdLoiuHXEBSOWOZ-6" vertex="1">
-          <mxGeometry y="15.661829761904759" width="73.5" height="35.45452380952381" as="geometry" />
+          <mxGeometry y="15.661829761904759" width="73" height="35.45452380952381" as="geometry" />
         </mxCell>
         <mxCell id="B-t6EtdLoiuHXEBSOWOZ-7" value="" style="group" parent="1" vertex="1" connectable="0">
           <mxGeometry x="428" y="132.01" width="71.5" height="66" as="geometry" />
@@ -98,7 +98,7 @@
           <mxGeometry x="1.4300000000000002" y="0.8839285714285714" width="68.64" height="64.23214285714286" as="geometry" />
         </mxCell>
         <mxCell id="B-t6EtdLoiuHXEBSOWOZ-9" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 15px;&quot;&gt;&lt;b style=&quot;&quot;&gt;Logistic&amp;nbsp;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;font-size: 15px;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 15px;&quot;&gt;&lt;b style=&quot;&quot;&gt;Regression&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="B-t6EtdLoiuHXEBSOWOZ-7" vertex="1">
-          <mxGeometry y="14.92" width="57" height="28.08" as="geometry" />
+          <mxGeometry x="7.25" y="15.99" width="57" height="28.08" as="geometry" />
         </mxCell>
         <mxCell id="B-t6EtdLoiuHXEBSOWOZ-11" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fillColor=#66B2FF;strokeColor=none;" parent="1" edge="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
